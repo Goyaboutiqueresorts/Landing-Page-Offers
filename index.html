@@ -10,6 +10,23 @@
   <meta property="og:title" content="Festive Season at Goya Boutique Resort">
   <meta property="og:description" content="Make this holiday season magical with memorable celebrations and a peaceful tropical retreat in the heart of Ubud.">
   <meta property="og:image" content="images/hero-1600.webp">
+    <!-- Meta Pixel -->
+  <script>
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+  n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+  document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '1600062198440486');
+  fbq('track', 'PageView');
+  fbq('track', 'ViewContent', {
+    content_name: 'Festive Offers 2026',
+    content_category: 'Christmas NYE'
+  });
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=1600062198440486&ev=PageView&noscript=1"/></noscript>
+  <!-- End Meta Pixel -->
 
   <!-- Hero image loads first -->
   <link rel="preload" as="image" type="image/avif"
@@ -486,5 +503,15 @@
       document.getElementById('y').textContent = new Date().getFullYear();
     })();
   </script>
+  <script>
+document.addEventListener('click', function (e) {
+  var a = e.target.closest('a[href*="booking.goyaboutiqueresorts.com"]');
+  if (!a || typeof fbq !== 'function') return;
+  fbq('trackCustom', 'ClickBook', {
+    link: a.href,
+    button: (a.innerText || '').trim().slice(0, 50)
+  });
+});
+</script>
 </body>
 </html>
