@@ -111,9 +111,8 @@
     }
     .hero-logo {
       position: absolute; top: max(18px, env(safe-area-inset-top)); left: 50%; transform: translateX(-50%);
-      background: var(--white); padding: 10px 12px; border-radius: 4px;
     }
-    .hero-logo img { width: 54px; }
+    .hero-logo img { width: 84px; }
     .hero-content { padding: 0 20px 44px; text-align: center; max-width: 720px; margin: 0 auto; }
     .hero .eyebrow { color: var(--white); opacity: .92; }
     .hero h1 {
@@ -164,6 +163,10 @@
     .perks { display: flex; justify-content: center; gap: 10px; margin: 26px 0 28px; }
     .perk { flex: 1; max-width: 150px; display: flex; flex-direction: column; align-items: center; gap: 8px; font-size: 14px; color: var(--brown); }
     .perk svg { width: 30px; height: 30px; color: var(--gold); }
+
+    /* ---------- Family Suite ---------- */
+    .family { padding-top: 0; }
+    .family .offer p.desc { margin: 0 0 28px; }
 
     /* ---------- Dining ---------- */
     .dining { background: var(--beige); }
@@ -249,7 +252,7 @@
         <source type="image/webp" srcset="images/hero-1000.webp 1000w, images/hero-1600.webp 1600w, images/hero-2134.webp 2134w" sizes="100vw">
         <img src="images/hero-1600.webp" alt="Goya Boutique Resort suite with festive gifts on the bed and a jungle view terrace" width="2134" height="1200" fetchpriority="high" decoding="async">
       </picture>
-      <div class="hero-logo"><img src="logo.webp" alt="Goya Boutique Resort" width="520" height="595"></div>
+      <div class="hero-logo"><img src="logo-white.webp" alt="Goya Boutique Resort" width="520" height="595"></div>
       <div class="hero-content">
         <p class="eyebrow">Festive Season 2026 &middot; Ubud, Bali</p>
         <h1>Your Festive Escape Awaits</h1>
@@ -270,7 +273,7 @@
         </div>
 
         <div class="carousel" aria-roledescription="carousel" aria-label="Room photos">
-          <div class="track" id="track" tabindex="0">
+          <div class="track" tabindex="0">
             <div class="slide" role="group" aria-roledescription="slide" aria-label="1 of 4">
               <img src="images/room-offer-1-1600.webp" srcset="images/room-offer-1-1000.webp 1000w, images/room-offer-1-1600.webp 1600w" sizes="(min-width: 1000px) 960px, 100vw" alt="Spacious suite with king bed, carved wall art and open bathroom" width="1600" height="1067" loading="lazy" decoding="async">
             </div>
@@ -316,6 +319,46 @@
             </li>
           </ul>
           <a class="btn be-link" href="https://booking.goyaboutiqueresorts.com/en?utm_source=metaads" target="_blank" rel="noopener" data-track="Book Online">Book Your Stay</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Family Suite -->
+    <section class="section family" id="family-suite" aria-labelledby="family-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">For Families</p>
+          <h2 id="family-title">Family Suite</h2>
+        </div>
+
+        <div class="carousel" aria-roledescription="carousel" aria-label="Family Suite photos">
+          <div class="track" tabindex="0">
+            <div class="slide" role="group" aria-roledescription="slide" aria-label="1 of 3">
+              <img src="images/family-suite-1-1600.webp" srcset="images/family-suite-1-1000.webp 1000w, images/family-suite-1-1600.webp 1600w" sizes="(min-width: 1000px) 960px, 100vw" alt="Goya Boutique Resort Family Suite, photo 1" width="1600" height="1067" loading="lazy" decoding="async">
+            </div>
+            <div class="slide" role="group" aria-roledescription="slide" aria-label="2 of 3">
+              <img src="images/family-suite-2-1600.webp" srcset="images/family-suite-2-1000.webp 1000w, images/family-suite-2-1600.webp 1600w" sizes="(min-width: 1000px) 960px, 100vw" alt="Goya Boutique Resort Family Suite, photo 2" width="1600" height="1067" loading="lazy" decoding="async">
+            </div>
+            <div class="slide" role="group" aria-roledescription="slide" aria-label="3 of 3">
+              <img src="images/family-suite-3-1600.webp" srcset="images/family-suite-3-1000.webp 1000w, images/family-suite-3-1600.webp 1600w" sizes="(min-width: 1000px) 960px, 100vw" alt="Goya Boutique Resort Family Suite, photo 3" width="1600" height="1067" loading="lazy" decoding="async">
+            </div>
+          </div>
+          <button class="arrow prev" type="button" aria-label="Previous photo">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+          </button>
+          <button class="arrow next" type="button" aria-label="Next photo">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+          </button>
+          <div class="dots" role="tablist" aria-label="Choose Family Suite photo">
+            <button class="dot" type="button" aria-label="Photo 1" aria-current="true"></button>
+            <button class="dot" type="button" aria-label="Photo 2"></button>
+            <button class="dot" type="button" aria-label="Photo 3"></button>
+          </div>
+        </div>
+
+        <div class="offer">
+          <p class="desc">Made for family time in Ubud, our Family Suite comfortably sleeps 2 adults and 2 children, with two large beds, warm wood interiors and glass doors opening to tropical greenery.</p>
+          <a class="btn" href="mailto:reservation@goyaboutiqueresorts.com?subject=Reservation%20Inquiry%20-%20Goya%20Boutique%20Resort&amp;body=Hello%20Goya%20Team%2C%0A%0AI%20would%20like%20to%20inquire%20about%20a%20stay.%0A%0AName%3A%0ACheck-in%3A%0ACheck-out%3A%0ANumber%20of%20guests%3A%0A%0AThank%20you." data-track="Email - Family Suite">Inquire Now</a>
         </div>
       </div>
     </section>
@@ -414,28 +457,30 @@
       });
 
       /* Carousel: native swipe via scroll-snap, plus arrows and dots */
-      var track = document.getElementById('track');
-      var slides = track.querySelectorAll('.slide');
-      var dots = document.querySelectorAll('.dot');
-      function current() { return Math.round(track.scrollLeft / track.clientWidth); }
-      function go(i) {
-        i = (i + slides.length) % slides.length;
-        track.scrollTo({ left: i * track.clientWidth, behavior: 'smooth' });
-      }
-      function sync() {
-        var i = current();
-        dots.forEach(function (d, n) { d.setAttribute('aria-current', n === i ? 'true' : 'false'); });
-      }
-      var t; track.addEventListener('scroll', function () { clearTimeout(t); t = setTimeout(sync, 60); }, { passive: true });
-      dots.forEach(function (d, n) { d.addEventListener('click', function () { go(n); }); });
-      document.querySelector('.arrow.prev').addEventListener('click', function () { go(current() - 1); });
-      document.querySelector('.arrow.next').addEventListener('click', function () { go(current() + 1); });
-      track.addEventListener('keydown', function (e) {
-        if (e.key === 'ArrowLeft') { e.preventDefault(); go(current() - 1); }
-        if (e.key === 'ArrowRight') { e.preventDefault(); go(current() + 1); }
+      document.querySelectorAll('.carousel').forEach(function (carousel) {
+        var track = carousel.querySelector('.track');
+        var slides = track.querySelectorAll('.slide');
+        var dots = carousel.querySelectorAll('.dot');
+        function current() { return Math.round(track.scrollLeft / track.clientWidth); }
+        function go(i) {
+          i = (i + slides.length) % slides.length;
+          track.scrollTo({ left: i * track.clientWidth, behavior: 'smooth' });
+        }
+        function sync() {
+          var i = current();
+          dots.forEach(function (d, n) { d.setAttribute('aria-current', n === i ? 'true' : 'false'); });
+        }
+        var t; track.addEventListener('scroll', function () { clearTimeout(t); t = setTimeout(sync, 60); }, { passive: true });
+        dots.forEach(function (d, n) { d.addEventListener('click', function () { go(n); }); });
+        carousel.querySelector('.arrow.prev').addEventListener('click', function () { go(current() - 1); });
+        carousel.querySelector('.arrow.next').addEventListener('click', function () { go(current() + 1); });
+        track.addEventListener('keydown', function (e) {
+          if (e.key === 'ArrowLeft') { e.preventDefault(); go(current() - 1); }
+          if (e.key === 'ArrowRight') { e.preventDefault(); go(current() + 1); }
+        });
+        /* Load the next slide early so swiping never shows an empty frame */
+        setTimeout(function () { slides.forEach(function (s) { s.querySelector('img').loading = 'eager'; }); }, 2500);
       });
-      /* Load the next slide early so swiping never shows an empty frame */
-      setTimeout(function () { slides.forEach(function (s) { s.querySelector('img').loading = 'eager'; }); }, 2500);
 
       /* Mobile sticky bar: appears once the hero buttons scroll out of view */
       var sticky = document.getElementById('sticky');
